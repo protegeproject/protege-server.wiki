@@ -1,6 +1,3 @@
-Intellimed protégé client-server installation
-====
-
 For the preparation of the integration of ontology based services into the intellimed application we have set up a protege client-server instance to enable doctors to work on the ontologies together in a team. The client-server mode allows multiple protege clients to simultaneously edit a shared ontology stored on a protege server. The client-server mode is also referred to as the multi-user mode of protege and is suitable for projects in which multiple users need to access and edit the same ontology. The communication between the client and server is realized using the Java Remote Method Invocation (RMI).
 
 The protege server for managing the intellimed ontology has been set up at Amazon EC2:
